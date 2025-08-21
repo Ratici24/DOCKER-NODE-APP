@@ -6,8 +6,10 @@ COPY package.json /app
 
 RUN npm install
 
-COPY . .
+COPY . /app
 
-EXPOSE 3000
+EXPOSE $PORT
 
-CMD [ "node", "app.js"]
+CMD [ "node", "app.js" ]
+
+
